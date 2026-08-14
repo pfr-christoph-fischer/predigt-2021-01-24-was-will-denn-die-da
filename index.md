@@ -10,7 +10,7 @@ summary: "\"Was will denn die da?\", ist genau die Frage, die im Rutbuch nicht v
 source: pfarrplaner
 source_id: "22@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Was will denn die da?\"."
-audio: audio.mp3
+audio: was-will-denn-die-da.mp3
 audio_duration: "17:39"
 legacy_id: 22
 events:
